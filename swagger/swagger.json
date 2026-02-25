@@ -1,0 +1,2053 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "My API",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/Search/InsertED_User_Ptf": {
+      "post": {
+        "tags": [
+          "Search"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EDUserPtfInput"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EDUserPtfInput"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EDUserPtfInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Search/UpdateED_User_Ptf": {
+      "post": {
+        "tags": [
+          "Search"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EDUserPtfInput"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EDUserPtfInput"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EDUserPtfInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Search/DeleteED_User_Ptf": {
+      "post": {
+        "tags": [
+          "Search"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EDUserPtfDeleteInput"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EDUserPtfDeleteInput"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EDUserPtfDeleteInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Search/GetED_User_Ptf": {
+      "get": {
+        "tags": [
+          "Search"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ED_User_Ptf"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ED_User_Ptf"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ED_User_Ptf"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Search/GetLatestESProbability": {
+      "post": {
+        "tags": [
+          "Search"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ESInput"
+                },
+                "nullable": true
+              }
+            },
+            "text/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ESInput"
+                },
+                "nullable": true
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ESInput"
+                },
+                "nullable": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ED_Models_Predictions"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ED_Models_Predictions"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ED_Models_Predictions"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Search/GetLatestCPYEDNews": {
+      "post": {
+        "tags": [
+          "Search"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ESInput"
+                },
+                "nullable": true
+              }
+            },
+            "text/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ESInput"
+                },
+                "nullable": true
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ESInput"
+                },
+                "nullable": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EDNewsDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EDNewsDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EDNewsDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Search/GetLatestCPYEDNewsRecaps": {
+      "post": {
+        "tags": [
+          "Search"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ESInput"
+                },
+                "nullable": true
+              }
+            },
+            "text/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ESInput"
+                },
+                "nullable": true
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ESInput"
+                },
+                "nullable": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ED_NewsRecaps"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ED_NewsRecaps"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ED_NewsRecaps"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Search/GetLatestPRIInfo": {
+      "post": {
+        "tags": [
+          "Search"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EDPriDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EDPriDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EDPriDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Search/GetLatestEDCpyInfo": {
+      "post": {
+        "tags": [
+          "Search"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ESInput"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ESInput"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ESInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EDCpyDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EDCpyDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EDCpyDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Search/GetLatestESDetails": {
+      "post": {
+        "tags": [
+          "Search"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ESInput"
+                },
+                "nullable": true
+              }
+            },
+            "text/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ESInput"
+                },
+                "nullable": true
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ESInput"
+                },
+                "nullable": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ESDetailsDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ESDetailsDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ESDetailsDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Search/GetLatestEDIndicators": {
+      "post": {
+        "tags": [
+          "Search"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/EDInput"
+                },
+                "nullable": true
+              }
+            },
+            "text/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/EDInput"
+                },
+                "nullable": true
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/EDInput"
+                },
+                "nullable": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EDIndicatorsDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EDIndicatorsDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/EDIndicatorsDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Search/GetEDAuditTrails": {
+      "post": {
+        "tags": [
+          "Search"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/EDInput"
+                },
+                "nullable": true
+              }
+            },
+            "text/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/EDInput"
+                },
+                "nullable": true
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/EDInput"
+                },
+                "nullable": true
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ED_Library_AuditTrails"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ED_Library_AuditTrails"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ED_Library_AuditTrails"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Search/GetAllEdEsCpy": {
+      "post": {
+        "tags": [
+          "Search"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CpySearchListOutput"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CpySearchListOutput"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CpySearchListOutput"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Search/SearchCounterPartyByRicos": {
+      "post": {
+        "tags": [
+          "Search"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": { }
+            },
+            "text/json": {
+              "schema": { }
+            },
+            "application/*+json": {
+              "schema": { }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CRT_CPY_BO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CRT_CPY_BO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CRT_CPY_BO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Search/SearchCounterParty": {
+      "post": {
+        "tags": [
+          "Search"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SearchInput"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SearchInput"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SearchInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CRT_CPY_Info"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CRT_CPY_Info"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CRT_CPY_Info"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Search/GetCurrentAsOfDate": {
+      "get": {
+        "tags": [
+          "Search"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string",
+                  "format": "date-time"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "string",
+                  "format": "date-time"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "string",
+                  "format": "date-time"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "EDUserPtfInput": {
+        "type": "object",
+        "properties": {
+          "RicosId": {
+            "type": "string",
+            "nullable": true
+          },
+          "Rank": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "EDUserPtfDeleteInput": {
+        "type": "object",
+        "properties": {
+          "RicosId": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ED_User_Ptf": {
+        "type": "object",
+        "properties": {
+          "UserId": {
+            "type": "string",
+            "nullable": true
+          },
+          "RicosId": {
+            "type": "string",
+            "nullable": true
+          },
+          "Rank": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ESInput": {
+        "type": "object",
+        "properties": {
+          "RicosId": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ED_Models_Predictions": {
+        "type": "object",
+        "properties": {
+          "ProductionID": {
+            "type": "string",
+            "nullable": true
+          },
+          "PredictionID": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPYLongName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ORG_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ORG_NAME": {
+            "type": "string",
+            "nullable": true
+          },
+          "WSID": {
+            "type": "string",
+            "nullable": true
+          },
+          "WSID_NAME": {
+            "type": "string",
+            "nullable": true
+          },
+          "ISIN": {
+            "type": "string",
+            "nullable": true
+          },
+          "Industry": {
+            "type": "string",
+            "nullable": true
+          },
+          "Y_predicted": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "Probability": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "RatingSnP": {
+            "type": "string",
+            "nullable": true
+          },
+          "InternalRating": {
+            "type": "string",
+            "nullable": true
+          },
+          "MarketDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "PeriodEndDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "FilingDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "UserFalsePositiveReport": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "UserFeedback": {
+            "type": "string",
+            "nullable": true
+          },
+          "Id": {
+            "type": "integer",
+            "format": "int64"
+          }
+        },
+        "additionalProperties": false
+      },
+      "EDNewsDto": {
+        "type": "object",
+        "properties": {
+          "Title": {
+            "type": "string",
+            "nullable": true
+          },
+          "PublicationDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "Extract": {
+            "type": "string",
+            "nullable": true
+          },
+          "RicosId": {
+            "type": "string",
+            "nullable": true
+          },
+          "SearchType": {
+            "type": "string",
+            "nullable": true
+          },
+          "MatchReason": {
+            "type": "string",
+            "nullable": true
+          },
+          "Value": {
+            "type": "string",
+            "nullable": true
+          },
+          "score": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ED_NewsRecaps": {
+        "type": "object",
+        "properties": {
+          "recap_id": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "recap": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EDPriDto": {
+        "type": "object",
+        "properties": {
+          "IndividualRisksPole_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPYInternalRatings_FinalInternalRating": {
+            "type": "string",
+            "nullable": true
+          },
+          "oldest_rating": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "newest_rating": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "EW_rate_pct": {
+            "type": "number",
+            "format": "double"
+          },
+          "USS_rate_pct": {
+            "type": "number",
+            "format": "double"
+          },
+          "Default_rate_pct": {
+            "type": "number",
+            "format": "double"
+          },
+          "Article_8_rate_pct": {
+            "type": "number",
+            "format": "double"
+          },
+          "Not_Flagged_rate_pct": {
+            "type": "number",
+            "format": "double"
+          },
+          "revenues_sum": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "asofdate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "CutOff": {
+            "type": "string",
+            "nullable": true
+          },
+          "Workspace": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EDCpyDto": {
+        "type": "object",
+        "properties": {
+          "CPY_Reference": {
+            "type": "string",
+            "nullable": true
+          },
+          "LongName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ShortName": {
+            "type": "string",
+            "nullable": true
+          },
+          "Category": {
+            "type": "string",
+            "nullable": true
+          },
+          "LargeFinancialInstitution": {
+            "type": "string",
+            "nullable": true
+          },
+          "UnregulatedFinancialInstitution": {
+            "type": "string",
+            "nullable": true
+          },
+          "BusinessSector": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "NationalityCountry": {
+            "type": "string",
+            "nullable": true
+          },
+          "RiskCountry": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPYInternalRatings_FinalInternalRating": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPYInternalRatings_Date": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "CPYInternalRatings_DoubtfulAttribute": {
+            "type": "string",
+            "nullable": true
+          },
+          "Revenues_AmountEur": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "asofdate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "CPH_Reference": {
+            "type": "string",
+            "nullable": true
+          },
+          "External_Rating": {
+            "type": "string",
+            "nullable": true
+          },
+          "External_Rating_Agency": {
+            "type": "string",
+            "nullable": true
+          },
+          "IndividualRisksPole_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "CutOff": {
+            "type": "string",
+            "nullable": true
+          },
+          "Workspace": {
+            "type": "string",
+            "nullable": true
+          },
+          "FEL_Type": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ESDetailsDto": {
+        "type": "object",
+        "properties": {
+          "PredictionID": {
+            "type": "string",
+            "nullable": true
+          },
+          "VariableName": {
+            "type": "string",
+            "nullable": true
+          },
+          "VariableType": {
+            "type": "string",
+            "nullable": true
+          },
+          "ValueString": {
+            "type": "string",
+            "nullable": true
+          },
+          "ValueDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "ValueFloat": {
+            "type": "string",
+            "nullable": true
+          },
+          "ShapContribution": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "RicosId": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EDInput": {
+        "type": "object",
+        "properties": {
+          "RicosId": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "IndicatorItem": {
+        "type": "object",
+        "properties": {
+          "FloatValue": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "StringValue": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EDIndicatorsDto": {
+        "type": "object",
+        "properties": {
+          "Market": {
+            "$ref": "#/components/schemas/IndicatorItem"
+          },
+          "AlternativeSignals": {
+            "$ref": "#/components/schemas/IndicatorItem"
+          },
+          "InternalIndicators": {
+            "$ref": "#/components/schemas/IndicatorItem"
+          },
+          "ExternalRating": {
+            "$ref": "#/components/schemas/IndicatorItem"
+          },
+          "EarlySignal": {
+            "$ref": "#/components/schemas/IndicatorItem"
+          },
+          "Total": {
+            "$ref": "#/components/schemas/IndicatorItem"
+          },
+          "DynamicNOF": {
+            "$ref": "#/components/schemas/IndicatorItem"
+          },
+          "Utilizations": {
+            "$ref": "#/components/schemas/IndicatorItem"
+          },
+          "FinancialsRatios": {
+            "$ref": "#/components/schemas/IndicatorItem"
+          },
+          "SectorIndicators": {
+            "$ref": "#/components/schemas/IndicatorItem"
+          },
+          "RicosId": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ED_Library_AuditTrails": {
+        "type": "object",
+        "properties": {
+          "CodeVersion": {
+            "type": "string",
+            "nullable": true
+          },
+          "AsOfDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "CPY_CA_CIB_ID": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY_Long_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "MaxMacroCat": {
+            "type": "string",
+            "nullable": true
+          },
+          "Score": {
+            "type": "string",
+            "nullable": true
+          },
+          "Story": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPH_Long_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPH_Group_ID": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPH_ECU_ID": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPH_ECU_Long_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY_Category_Code_L3": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY_Business_Line_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY_Residence_Country_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY_Control_Country_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY_Risk_Country_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY_Rating_NOR": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY_Rating_NOR_Date": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY_Rating_Methodology": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPH_Rating_NOR": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPH_Rating_NOR_Date": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPH_Rating_Methodology": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY_RUN_entity": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY_Business_Area_Code_L1": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY_Business_Area_Code_L2": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY_Business_Area_L2": {
+            "type": "string",
+            "nullable": true
+          },
+          "FEL_CEL": {
+            "type": "string",
+            "nullable": true
+          },
+          "Under_Special_Supervision": {
+            "type": "string",
+            "nullable": true
+          },
+          "Date_Entrance_USS": {
+            "type": "string",
+            "nullable": true
+          },
+          "Date_Exit_USS": {
+            "type": "string",
+            "nullable": true
+          },
+          "Total_CPY_Authorization_Mio": {
+            "type": "string",
+            "nullable": true
+          },
+          "Total_CPY_Commitment_Mio": {
+            "type": "string",
+            "nullable": true
+          },
+          "Total_CPY_Utilisation_Mio": {
+            "type": "string",
+            "nullable": true
+          },
+          "Total_CPH_Authorization_Mio": {
+            "type": "string",
+            "nullable": true
+          },
+          "Total_CPH_Commitment_Mio": {
+            "type": "string",
+            "nullable": true
+          },
+          "Total_CPH_Utilisation_Mio": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_InternalIndicators": {
+            "type": "string",
+            "nullable": true
+          },
+          "Story_InternalIndicators": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_Early_Warning": {
+            "type": "string",
+            "nullable": true
+          },
+          "Date_Entrance_Early_Warning": {
+            "type": "string",
+            "nullable": true
+          },
+          "Date_Exit_Early_Warning": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_News_Digimind": {
+            "type": "string",
+            "nullable": true
+          },
+          "Date_Latest_News_Risk_Watch": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_Forbearance": {
+            "type": "string",
+            "nullable": true
+          },
+          "Story_Utilizations": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_Utilizations": {
+            "type": "string",
+            "nullable": true
+          },
+          "Total_CPY_Initial_Total_Tranche_Amount_EUR": {
+            "type": "string",
+            "nullable": true
+          },
+          "Total_CPY_Initial_CACIB_Commitment_EUR": {
+            "type": "string",
+            "nullable": true
+          },
+          "Total_CPY_RCF_Commitment_EUR": {
+            "type": "string",
+            "nullable": true
+          },
+          "CreditRisk_Bilan_last_CPY_EUR": {
+            "type": "string",
+            "nullable": true
+          },
+          "CreditRisk_HB_last_CPY_EUR": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY_Weekly_Drawdown_EUR": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY_Weekly_Drawdown_PCT": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY_Total_Drawdown_PCT": {
+            "type": "string",
+            "nullable": true
+          },
+          "Max_RCF_Weekly_Drawdown_PCT": {
+            "type": "string",
+            "nullable": true
+          },
+          "Max_RCF_Total_Drawdown_PCT": {
+            "type": "string",
+            "nullable": true
+          },
+          "RCF_Utilization_1": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_ExternalRating": {
+            "type": "string",
+            "nullable": true
+          },
+          "Story_ExternalRating": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_notch_gap": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_ext_rating_Eplus": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_outlook_change": {
+            "type": "string",
+            "nullable": true
+          },
+          "Moodys_Rating": {
+            "type": "string",
+            "nullable": true
+          },
+          "Moodys_rating_change_date": {
+            "type": "string",
+            "nullable": true
+          },
+          "Moodys_Outlook": {
+            "type": "string",
+            "nullable": true
+          },
+          "Moodys_outlook_change_date": {
+            "type": "string",
+            "nullable": true
+          },
+          "SnP_Rating": {
+            "type": "string",
+            "nullable": true
+          },
+          "SnP_rating_change_date": {
+            "type": "string",
+            "nullable": true
+          },
+          "SnP_Outlook": {
+            "type": "string",
+            "nullable": true
+          },
+          "SnP_outlook_change_date": {
+            "type": "string",
+            "nullable": true
+          },
+          "Fitch_Rating": {
+            "type": "string",
+            "nullable": true
+          },
+          "Fitch_rating_change_date": {
+            "type": "string",
+            "nullable": true
+          },
+          "Fitch_Outlook": {
+            "type": "string",
+            "nullable": true
+          },
+          "Fitch_outlook_change_date": {
+            "type": "string",
+            "nullable": true
+          },
+          "Ecart_Max": {
+            "type": "string",
+            "nullable": true
+          },
+          "Ecart_Moodys": {
+            "type": "string",
+            "nullable": true
+          },
+          "Ecart_Fitch": {
+            "type": "string",
+            "nullable": true
+          },
+          "Ecart_SP": {
+            "type": "string",
+            "nullable": true
+          },
+          "ExternalAgency_Outlook_1": {
+            "type": "string",
+            "nullable": true
+          },
+          "ExternalAgency_Outlook_2": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_Market": {
+            "type": "string",
+            "nullable": true
+          },
+          "Story_Market": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_Equity": {
+            "type": "string",
+            "nullable": true
+          },
+          "Story_Equity": {
+            "type": "string",
+            "nullable": true
+          },
+          "ISIN": {
+            "type": "string",
+            "nullable": true
+          },
+          "Market_capitalization_value": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_Equity_1d": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_Equity_1w": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_Equity_1m": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_Equity_1q": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_Equity_1y": {
+            "type": "string",
+            "nullable": true
+          },
+          "Source_quantitative_data": {
+            "type": "string",
+            "nullable": true
+          },
+          "Story_CDS": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_CDS": {
+            "type": "string",
+            "nullable": true
+          },
+          "Trade_Date_CDS": {
+            "type": "string",
+            "nullable": true
+          },
+          "RedCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "Liquidity": {
+            "type": "string",
+            "nullable": true
+          },
+          "Spread5y": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_CDS_1d_abs": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_CDS_1w_abs": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_CDS_1m_abs": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_CDS_1q_abs": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_CDS_1y_abs": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_CDS_1d": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_CDS_1w": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_CDS_1m": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_CDS_1q": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_CDS_1y": {
+            "type": "string",
+            "nullable": true
+          },
+          "Market_CDS_1": {
+            "type": "string",
+            "nullable": true
+          },
+          "Market_CDS_2": {
+            "type": "string",
+            "nullable": true
+          },
+          "Market_CDS_3": {
+            "type": "string",
+            "nullable": true
+          },
+          "Market_CDS_4": {
+            "type": "string",
+            "nullable": true
+          },
+          "Market_CDS_5": {
+            "type": "string",
+            "nullable": true
+          },
+          "Total_tocades_bonds": {
+            "type": "string",
+            "nullable": true
+          },
+          "Story_Bonds": {
+            "type": "string",
+            "nullable": true
+          },
+          "Trading_price_cheapest_issuance": {
+            "type": "string",
+            "nullable": true
+          },
+          "Date_Bonds_data_latest_update": {
+            "type": "string",
+            "nullable": true
+          },
+          "Avg_Price_Discount": {
+            "type": "string",
+            "nullable": true
+          },
+          "market_bonds_1": {
+            "type": "string",
+            "nullable": true
+          },
+          "ZSpread_Mean": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_Avg_Zpread_1D": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_Avg_Zpread_1W": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_Avg_Zpread_1M": {
+            "type": "string",
+            "nullable": true
+          },
+          "Var_Avg_Zpread_1Q": {
+            "type": "string",
+            "nullable": true
+          },
+          "market_bonds_2": {
+            "type": "string",
+            "nullable": true
+          },
+          "ISIN_WorstBond": {
+            "type": "string",
+            "nullable": true
+          },
+          "Worst_Price_Var_1D": {
+            "type": "string",
+            "nullable": true
+          },
+          "Worst_Price_Var_1W": {
+            "type": "string",
+            "nullable": true
+          },
+          "Worst_Price_Var_1M": {
+            "type": "string",
+            "nullable": true
+          },
+          "Worst_Price_Var_1Q": {
+            "type": "string",
+            "nullable": true
+          },
+          "market_bonds_3": {
+            "type": "string",
+            "nullable": true
+          },
+          "UsageInstrumentSubType": {
+            "type": "string",
+            "nullable": true
+          },
+          "MaturityDate": {
+            "type": "string",
+            "nullable": true
+          },
+          "IssuePrice": {
+            "type": "string",
+            "nullable": true
+          },
+          "min_1Y_ClosePrice": {
+            "type": "string",
+            "nullable": true
+          },
+          "Story_FinancialsRatios": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_FinancialsRatios": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_SectorIndicators": {
+            "type": "string",
+            "nullable": true
+          },
+          "Story_SectorIndicators": {
+            "type": "string",
+            "nullable": true
+          },
+          "IFRS_stress_sector": {
+            "type": "string",
+            "nullable": true
+          },
+          "IFRS_stress_level": {
+            "type": "string",
+            "nullable": true
+          },
+          "Story_EarlySignal": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_EarlySignal": {
+            "type": "string",
+            "nullable": true
+          },
+          "Date_prediction_ES": {
+            "type": "string",
+            "nullable": true
+          },
+          "Story_DynamicNOF": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_DynamicNOF": {
+            "type": "string",
+            "nullable": true
+          },
+          "Updated_NOF_story": {
+            "type": "string",
+            "nullable": true
+          },
+          "Updated_NOF_tocade": {
+            "type": "string",
+            "nullable": true
+          },
+          "Points_diff_prev_NOF": {
+            "type": "string",
+            "nullable": true
+          },
+          "Confidence_degree_indicator": {
+            "type": "string",
+            "nullable": true
+          },
+          "Months_since_NOF_validated": {
+            "type": "string",
+            "nullable": true
+          },
+          "Sub_story_3_ratios_deteriorating": {
+            "type": "string",
+            "nullable": true
+          },
+          "Sub_story_3_ratios_improving": {
+            "type": "string",
+            "nullable": true
+          },
+          "Date_financials_used": {
+            "type": "string",
+            "nullable": true
+          },
+          "Period_financials_used": {
+            "type": "string",
+            "nullable": true
+          },
+          "Source_data_calculation": {
+            "type": "string",
+            "nullable": true
+          },
+          "Story_AlternativeSignals": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_AlternativeSignals": {
+            "type": "string",
+            "nullable": true
+          },
+          "Tocade_Fraude_1": {
+            "type": "string",
+            "nullable": true
+          },
+          "Fraud_story": {
+            "type": "string",
+            "nullable": true
+          },
+          "variableScore_8": {
+            "type": "string",
+            "nullable": true
+          },
+          "DateExerciceYearN": {
+            "type": "string",
+            "nullable": true
+          },
+          "TypeDeCompteYearN": {
+            "type": "string",
+            "nullable": true
+          },
+          "DateExerciceYearN_1": {
+            "type": "string",
+            "nullable": true
+          },
+          "TypeDeCompteYearN_1": {
+            "type": "string",
+            "nullable": true
+          },
+          "Beneish_Asset_Quality_Index": {
+            "type": "string",
+            "nullable": true
+          },
+          "Beneish_Days_Sales_Receivables_Index": {
+            "type": "string",
+            "nullable": true
+          },
+          "Beneish_Sales_Growth_Index": {
+            "type": "string",
+            "nullable": true
+          },
+          "Beneish_Depreciation_Index": {
+            "type": "string",
+            "nullable": true
+          },
+          "Beneish_SGA_Expenses_Index": {
+            "type": "string",
+            "nullable": true
+          },
+          "Beneish_Total_Accruals_Total_Assets": {
+            "type": "string",
+            "nullable": true
+          },
+          "Beneish_Leverage_Index": {
+            "type": "string",
+            "nullable": true
+          },
+          "Beneish_Gross_Margin_Index": {
+            "type": "string",
+            "nullable": true
+          },
+          "Comment": {
+            "type": "string",
+            "nullable": true
+          },
+          "ManualFollowupFlag": {
+            "type": "string",
+            "nullable": true
+          },
+          "Comment_or_flag_date": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CpySearchListOutput": {
+        "type": "object",
+        "properties": {
+          "ObjectId": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPY": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPYLongName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ORG_ID": {
+            "type": "string",
+            "nullable": true
+          },
+          "ORG_NAME": {
+            "type": "string",
+            "nullable": true
+          },
+          "PRI": {
+            "type": "string",
+            "nullable": true
+          },
+          "CPH_Reference": {
+            "type": "string",
+            "nullable": true
+          },
+          "GPE_ShortName": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CRT_CPY_Info": {
+        "type": "object",
+        "properties": {
+          "Reference": {
+            "type": "string",
+            "nullable": true
+          },
+          "Name": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+      
+    }
+  }
+}
