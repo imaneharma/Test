@@ -1,9 +1,9 @@
 import { Request, Response } from "express";
 
-
+// Re-export typed handler signature for convenience
 export type Handler = (req: Request, res: Response) => void | Promise<void>;
 
-
+// ---- Input DTOs ----
 
 export interface RicosInput {
   RicosId: string;
@@ -19,7 +19,7 @@ export interface SearchByNameInput {
   Reference?: string;
 }
 
-
+// ---- Data shapes (subset of fields) ----
 
 export interface EdEsCpyRecord {
   ObjectId: string;
